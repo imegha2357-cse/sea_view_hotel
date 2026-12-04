@@ -1,42 +1,4 @@
 {
-  "hero": [
-    {
-      "image": "vivekananda",
-      "caption": "Vivekananda Rock Memorial, a short ferry ride away"
-    },
-    {
-      "image": "building",
-      "caption": "Hotel Sea View, East Car Street"
-    },
-    {
-      "image": "roomDeluxe",
-      "caption": "Deluxe Seaview Room"
-    },
-    {
-      "image": "restaurant1",
-      "caption": "Sea View Restaurant"
-    },
-    {
-      "image": "frontNight",
-      "caption": "Hotel Sea View, East Car Street, at night"
-    }
-  ],
-  "seeded": true,
-  "categories": [
-    {
-      "id": "sea-view",
-      "title": "Sea-view rooms",
-      "text": "Rooms on the sea side of the hotel, facing the Vivekananda Rock Memorial and the Thiruvalluvar Statue. The sunrise comes to you."
-    },
-    {
-      "id": "city-family",
-      "title": "City and family rooms",
-      "text": "Standard Rooms look over the town, and the interconnected Twin Rooms keep families together, with one balcony facing the sea."
-    }
-  ],
-  "updated_at": "2026-10-30T11:31:11.379Z",
-  "highlights": {},
-  "updated_by": "imegha2357@gmail.com",
   "gallery": [
     {
       "image": "building",
@@ -179,5 +141,43 @@
       "cat": "Hotel"
     }
   ],
-  "banners": {}
+  "seeded": true,
+  "banners": {},
+  "hero": [
+    {
+      "image": "vivekananda",
+      "caption": "Vivekananda Rock Memorial, a short ferry ride away"
+    },
+    {
+      "image": "building",
+      "caption": "Hotel Sea View, East Car Street"
+    },
+    {
+      "image": "roomDeluxe",
+      "caption": "Deluxe Seaview Room"
+    },
+    {
+      "image": "restaurant1",
+      "caption": "Sea View Restaurant"
+    },
+    {
+      "image": "frontNight",
+      "caption": "Hotel Sea View, East Car Street, at night"
+    }
+  ],
+  "categories": [
+    {
+      "id": "sea-view",
+      "title": "Sea-view rooms",
+      "text": "Rooms on the sea side of the hotel, facing the Vivekananda Rock Memorial and the Thiruvalluvar Statue. The sunrise comes to you."
+    },
+    {
+      "id": "city-family",
+      "title": "City and family rooms",
+      "text": "Standard Rooms look over the town, and the interconnected Twin Rooms keep families together, with one balcony facing the sea."
+    }
+  ],
+  "updated_by": "imegha2357@gmail.com",
+  "highlights": {},
+  "updated_at": "2026-10-30T11:31:11.379Z"
 }
