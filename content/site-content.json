@@ -1,8 +1,4 @@
 {
-  "highlights": {},
-  "banners": {},
-  "seeded": true,
-  "updated_at": "2026-10-30T11:31:11.379Z",
   "categories": [
     {
       "id": "sea-view",
@@ -179,5 +175,9 @@
       "image": "frontNight",
       "caption": "Hotel Sea View, East Car Street, at night"
     }
-  ]
+  ],
+  "banners": {},
+  "seeded": true,
+  "updated_at": "2026-10-30T11:31:11.379Z",
+  "highlights": {}
 }
