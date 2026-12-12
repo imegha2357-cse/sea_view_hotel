@@ -1,19 +1,162 @@
 {
   "highlights": {},
+  "updated_at": "2026-10-30T11:31:11.379Z",
   "seeded": true,
   "categories": [
     {
-      "id": "sea-view",
       "title": "Sea-view rooms",
-      "text": "Rooms on the sea side of the hotel, facing the Vivekananda Rock Memorial and the Thiruvalluvar Statue. The sunrise comes to you."
+      "text": "Rooms on the sea side of the hotel, facing the Vivekananda Rock Memorial and the Thiruvalluvar Statue. The sunrise comes to you.",
+      "id": "sea-view"
     },
     {
+      "id": "city-family",
       "title": "City and family rooms",
-      "text": "Standard Rooms look over the town, and the interconnected Twin Rooms keep families together, with one balcony facing the sea.",
-      "id": "city-family"
+      "text": "Standard Rooms look over the town, and the interconnected Twin Rooms keep families together, with one balcony facing the sea."
     }
   ],
-  "updated_by": "imegha2357@gmail.com",
+  "banners": {},
+  "gallery": [
+    {
+      "cat": "Hotel",
+      "image": "building",
+      "alt": ""
+    },
+    {
+      "cat": "Rooms",
+      "image": "roomDeluxe",
+      "alt": ""
+    },
+    {
+      "cat": "Views",
+      "image": "vivekananda",
+      "alt": ""
+    },
+    {
+      "alt": "",
+      "cat": "Hotel",
+      "image": "lobby"
+    },
+    {
+      "image": "restaurant1",
+      "alt": "",
+      "cat": "Dining"
+    },
+    {
+      "image": "roomSuite",
+      "cat": "Rooms",
+      "alt": ""
+    },
+    {
+      "image": "thiruvalluvar",
+      "alt": "",
+      "cat": "Views"
+    },
+    {
+      "cat": "Hotel",
+      "alt": "",
+      "image": "entrance"
+    },
+    {
+      "cat": "Dining",
+      "image": "bar1",
+      "alt": ""
+    },
+    {
+      "alt": "",
+      "image": "roomCorner",
+      "cat": "Rooms"
+    },
+    {
+      "alt": "",
+      "cat": "Views",
+      "image": "sunset"
+    },
+    {
+      "alt": "",
+      "image": "dining",
+      "cat": "Dining"
+    },
+    {
+      "alt": "",
+      "image": "roomTwin",
+      "cat": "Rooms"
+    },
+    {
+      "alt": "",
+      "image": "meeting",
+      "cat": "Hotel"
+    },
+    {
+      "image": "beach",
+      "cat": "Views",
+      "alt": ""
+    },
+    {
+      "alt": "",
+      "cat": "Dining",
+      "image": "restaurant2"
+    },
+    {
+      "alt": "",
+      "cat": "Rooms",
+      "image": "roomStandard"
+    },
+    {
+      "cat": "Dining",
+      "alt": "",
+      "image": "bar2"
+    },
+    {
+      "alt": "",
+      "image": "gandhi",
+      "cat": "Views"
+    },
+    {
+      "alt": "Lounge beside the lobby",
+      "cat": "Hotel",
+      "image": "lounge"
+    },
+    {
+      "cat": "Hotel",
+      "image": "lobbyEntrance",
+      "alt": "Lobby and entrance"
+    },
+    {
+      "cat": "Hotel",
+      "alt": "Marble steps up to the lobby",
+      "image": "foyer"
+    },
+    {
+      "alt": "The view from a corner room",
+      "cat": "Rooms",
+      "image": "roomCornerView"
+    },
+    {
+      "cat": "Dining",
+      "image": "buffetArea",
+      "alt": "Buffet area"
+    },
+    {
+      "alt": "Buffet counter",
+      "image": "buffet",
+      "cat": "Dining"
+    },
+    {
+      "alt": "Restaurant seating",
+      "image": "restaurantHall",
+      "cat": "Dining"
+    },
+    {
+      "alt": "Conference hall in theatre seating",
+      "image": "conferenceTheatre",
+      "cat": "Hotel"
+    },
+    {
+      "cat": "Hotel",
+      "image": "meetingHall",
+      "alt": "Hall set for a function"
+    }
+  ],
   "hero": [
     {
       "image": "vivekananda",
@@ -28,156 +171,13 @@
       "image": "roomDeluxe"
     },
     {
-      "image": "restaurant1",
-      "caption": "Sea View Restaurant"
+      "caption": "Sea View Restaurant",
+      "image": "restaurant1"
     },
     {
       "image": "frontNight",
       "caption": "Hotel Sea View, East Car Street, at night"
     }
   ],
-  "gallery": [
-    {
-      "image": "building",
-      "cat": "Hotel",
-      "alt": ""
-    },
-    {
-      "image": "roomDeluxe",
-      "cat": "Rooms",
-      "alt": ""
-    },
-    {
-      "image": "vivekananda",
-      "alt": "",
-      "cat": "Views"
-    },
-    {
-      "cat": "Hotel",
-      "alt": "",
-      "image": "lobby"
-    },
-    {
-      "image": "restaurant1",
-      "cat": "Dining",
-      "alt": ""
-    },
-    {
-      "cat": "Rooms",
-      "alt": "",
-      "image": "roomSuite"
-    },
-    {
-      "cat": "Views",
-      "alt": "",
-      "image": "thiruvalluvar"
-    },
-    {
-      "alt": "",
-      "image": "entrance",
-      "cat": "Hotel"
-    },
-    {
-      "image": "bar1",
-      "cat": "Dining",
-      "alt": ""
-    },
-    {
-      "image": "roomCorner",
-      "alt": "",
-      "cat": "Rooms"
-    },
-    {
-      "cat": "Views",
-      "image": "sunset",
-      "alt": ""
-    },
-    {
-      "alt": "",
-      "image": "dining",
-      "cat": "Dining"
-    },
-    {
-      "image": "roomTwin",
-      "alt": "",
-      "cat": "Rooms"
-    },
-    {
-      "alt": "",
-      "image": "meeting",
-      "cat": "Hotel"
-    },
-    {
-      "cat": "Views",
-      "alt": "",
-      "image": "beach"
-    },
-    {
-      "cat": "Dining",
-      "image": "restaurant2",
-      "alt": ""
-    },
-    {
-      "image": "roomStandard",
-      "alt": "",
-      "cat": "Rooms"
-    },
-    {
-      "cat": "Dining",
-      "alt": "",
-      "image": "bar2"
-    },
-    {
-      "alt": "",
-      "image": "gandhi",
-      "cat": "Views"
-    },
-    {
-      "image": "lounge",
-      "alt": "Lounge beside the lobby",
-      "cat": "Hotel"
-    },
-    {
-      "image": "lobbyEntrance",
-      "alt": "Lobby and entrance",
-      "cat": "Hotel"
-    },
-    {
-      "alt": "Marble steps up to the lobby",
-      "image": "foyer",
-      "cat": "Hotel"
-    },
-    {
-      "cat": "Rooms",
-      "alt": "The view from a corner room",
-      "image": "roomCornerView"
-    },
-    {
-      "image": "buffetArea",
-      "alt": "Buffet area",
-      "cat": "Dining"
-    },
-    {
-      "image": "buffet",
-      "cat": "Dining",
-      "alt": "Buffet counter"
-    },
-    {
-      "image": "restaurantHall",
-      "alt": "Restaurant seating",
-      "cat": "Dining"
-    },
-    {
-      "alt": "Conference hall in theatre seating",
-      "cat": "Hotel",
-      "image": "conferenceTheatre"
-    },
-    {
-      "cat": "Hotel",
-      "alt": "Hall set for a function",
-      "image": "meetingHall"
-    }
-  ],
-  "banners": {},
-  "updated_at": "2026-10-30T11:31:11.379Z"
+  "updated_by": "imegha2357@gmail.com"
 }
