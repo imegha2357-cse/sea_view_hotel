@@ -1,8 +1,19 @@
 [
   {
     "id": "corner-deluxe",
-    "name": "Corner Deluxe Room",
+    "updated_at": "2026-10-30T11:31:27.190Z",
+    "rate": null,
+    "images": [
+      "roomCorner",
+      "roomCornerView"
+    ],
+    "description": "Set on a corner of the building on the sunrise side, looking out over the sea.",
+    "category": "sea-view",
+    "guests": 4,
+    "order": 3,
     "size": "",
+    "beds": "King or twin",
+    "occupancy": "2 adults + 2 children under 6",
     "amenities": [
       "sea_view",
       "sunrise",
@@ -12,86 +23,35 @@
       "room_service"
     ],
     "published": true,
-    "images": [
-      "roomCorner",
-      "roomCornerView"
-    ],
-    "rate": null,
-    "summary": "Set on a corner of the building on the sunrise side, looking out over the sea.",
-    "category": "sea-view",
-    "view": "Sea view",
-    "beds": "King or twin",
     "features": [
       "Corner position",
       "Sea view on the sunrise side",
       "Private bathroom",
       "Television"
     ],
-    "guests": 4,
-    "description": "Set on a corner of the building on the sunrise side, looking out over the sea.",
-    "order": 3,
+    "view": "Sea view",
+    "summary": "Set on a corner of the building on the sunrise side, looking out over the sea.",
     "updated_by": "imegha2357@gmail.com",
-    "occupancy": "2 adults + 2 children under 6",
-    "updated_at": "2026-10-30T11:31:27.190Z"
+    "name": "Corner Deluxe Room"
   },
   {
     "id": "deluxe-seaview",
-    "category": "sea-view",
-    "summary": "Our classic sea-facing room. Look straight out to the Vivekananda Rock Memorial and the Thiruvalluvar Statue, and watch the sunrise without leaving your bed.",
-    "order": 1,
-    "occupancy": "2 adults + 2 children under 6",
-    "updated_at": "2026-10-30T10:43:45.759Z",
-    "updated_by": "imegha2357@gmail.com",
-    "beds": "King or twin",
-    "guests": 4,
-    "rate": null,
-    "images": [
-      "roomDeluxe",
-      "seaView"
-    ],
-    "published": true,
-    "description": "Our classic sea-facing room. Look straight out to the Vivekananda Rock Memorial and the Thiruvalluvar Statue, and watch the sunrise without leaving your bed.",
-    "view": "Sea view",
-    "amenities": [
-      "sea_view",
-      "sunrise",
-      "bathroom",
-      "tv",
-      "phone",
-      "room_service",
-      "work_area"
-    ],
     "name": "Deluxe Seaview Room",
-    "size": "",
+    "order": 1,
+    "category": "sea-view",
     "features": [
       "Faces the island memorials",
       "Sunrise from the bed",
       "Private bathroom",
       "Television",
       "Work area"
-    ]
-  },
-  {
-    "id": "executive-suite",
-    "size": "",
-    "name": "Executive Suite",
-    "images": [
-      "roomSuite",
-      "vivekananda"
     ],
-    "order": 5,
-    "description": "The hotel’s suite category: sea views across to the two island memorials, the sunrise from the bed, and a work area for longer stays.",
+    "summary": "Our classic sea-facing room. Look straight out to the Vivekananda Rock Memorial and the Thiruvalluvar Statue, and watch the sunrise without leaving your bed.",
+    "updated_by": "imegha2357@gmail.com",
     "view": "Sea view",
-    "features": [
-      "Suite",
-      "Sea views to the island memorials",
-      "Sunrise from the bed",
-      "Work area"
-    ],
-    "rate": null,
-    "occupancy": "2 adults + 2 children under 6",
-    "category": "sea-view",
-    "summary": "The hotel’s suite category: sea views across to the two island memorials, the sunrise from the bed, and a work area for longer stays.",
+    "size": "",
+    "beds": "King or twin",
+    "updated_at": "2026-10-30T10:43:45.759Z",
     "amenities": [
       "sea_view",
       "sunrise",
@@ -101,18 +61,61 @@
       "room_service",
       "work_area"
     ],
-    "beds": "King or twin",
-    "updated_by": "imegha2357@gmail.com",
-    "updated_at": "2026-10-29T17:43:13.217Z",
     "published": true,
+    "rate": null,
+    "occupancy": "2 adults + 2 children under 6",
+    "images": [
+      "roomDeluxe",
+      "seaView"
+    ],
+    "description": "Our classic sea-facing room. Look straight out to the Vivekananda Rock Memorial and the Thiruvalluvar Statue, and watch the sunrise without leaving your bed.",
     "guests": 4
   },
   {
-    "id": "standard",
-    "size": "300 sq ft",
-    "name": "Standard Room",
-    "category": "city-family",
+    "id": "executive-suite",
+    "updated_at": "2026-10-29T17:43:13.217Z",
+    "summary": "The hotel’s suite category: sea views across to the two island memorials, the sunrise from the bed, and a work area for longer stays.",
+    "name": "Executive Suite",
+    "order": 5,
+    "view": "Sea view",
+    "category": "sea-view",
+    "beds": "King or twin",
+    "size": "",
+    "occupancy": "2 adults + 2 children under 6",
     "guests": 4,
+    "updated_by": "imegha2357@gmail.com",
+    "description": "The hotel’s suite category: sea views across to the two island memorials, the sunrise from the bed, and a work area for longer stays.",
+    "published": true,
+    "amenities": [
+      "sea_view",
+      "sunrise",
+      "bathroom",
+      "tv",
+      "phone",
+      "room_service",
+      "work_area"
+    ],
+    "features": [
+      "Suite",
+      "Sea views to the island memorials",
+      "Sunrise from the bed",
+      "Work area"
+    ],
+    "images": [
+      "roomSuite",
+      "vivekananda"
+    ],
+    "rate": null
+  },
+  {
+    "id": "standard",
+    "beds": "King or twin",
+    "size": "300 sq ft",
+    "summary": "Wooden furnishings, a work area and views over the town as the evening lights come on.",
+    "description": "Wooden furnishings, a work area and views over the town as the evening lights come on.",
+    "images": [
+      "roomStandard"
+    ],
     "published": true,
     "amenities": [
       "city_view",
@@ -123,17 +126,14 @@
       "work_area"
     ],
     "rate": null,
-    "description": "Wooden furnishings, a work area and views over the town as the evening lights come on.",
-    "view": "City view",
-    "beds": "King or twin",
-    "occupancy": "2 adults + 2 children under 6",
+    "guests": 4,
     "updated_at": "2026-10-29T19:43:14.311Z",
+    "occupancy": "2 adults + 2 children under 6",
     "order": 2,
-    "summary": "Wooden furnishings, a work area and views over the town as the evening lights come on.",
+    "category": "city-family",
     "updated_by": "imegha2357@gmail.com",
-    "images": [
-      "roomStandard"
-    ],
+    "name": "Standard Room",
+    "view": "City view",
     "features": [
       "Private bathroom",
       "Television",
@@ -143,9 +143,25 @@
   },
   {
     "id": "twin",
-    "category": "city-family",
+    "features": [
+      "Two balconies",
+      "Interconnecting door",
+      "Sea and city views"
+    ],
+    "beds": "King or twin",
     "size": "",
+    "updated_at": "2026-10-29T17:43:13.217Z",
+    "images": [
+      "roomTwin"
+    ],
+    "category": "city-family",
+    "rate": null,
+    "guests": 8,
+    "updated_by": "imegha2357@gmail.com",
+    "order": 4,
     "name": "Twin Room (interconnected)",
+    "view": "Sea and city view",
+    "summary": "Two interconnected rooms for families staying together. One balcony faces the sea and sunrise; the other overlooks the town.",
     "published": true,
     "amenities": [
       "sea_view",
@@ -157,23 +173,7 @@
       "phone",
       "room_service"
     ],
-    "view": "Sea and city view",
     "description": "Two interconnected rooms for families staying together. One balcony faces the sea and sunrise; the other overlooks the town.",
-    "images": [
-      "roomTwin"
-    ],
-    "rate": null,
-    "occupancy": "4 adults + 4 children under 6",
-    "summary": "Two interconnected rooms for families staying together. One balcony faces the sea and sunrise; the other overlooks the town.",
-    "order": 4,
-    "guests": 8,
-    "beds": "King or twin",
-    "updated_at": "2026-10-29T17:43:13.217Z",
-    "updated_by": "imegha2357@gmail.com",
-    "features": [
-      "Two balconies",
-      "Interconnecting door",
-      "Sea and city views"
-    ]
+    "occupancy": "4 adults + 4 children under 6"
   }
 ]
