@@ -1,21 +1,18 @@
 [
   {
     "id": "corner-deluxe",
-    "name": "Corner Deluxe Room",
-    "images": [
-      "roomCorner",
-      "roomCornerView"
-    ],
-    "order": 3,
     "features": [
       "Corner position",
       "Sea view on the sunrise side",
       "Private bathroom",
       "Television"
     ],
-    "updated_at": "2026-10-30T11:31:27.190Z",
-    "published": true,
+    "view": "Sea view",
     "category": "sea-view",
+    "updated_at": "2026-10-30T11:31:27.190Z",
+    "updated_by": "imegha2357@gmail.com",
+    "summary": "Set on a corner of the building on the sunrise side, looking out over the sea.",
+    "description": "Set on a corner of the building on the sunrise side, looking out over the sea.",
     "amenities": [
       "sea_view",
       "sunrise",
@@ -25,25 +22,32 @@
       "room_service"
     ],
     "beds": "King or twin",
-    "view": "Sea view",
-    "summary": "Set on a corner of the building on the sunrise side, looking out over the sea.",
-    "rate": null,
     "size": "",
-    "description": "Set on a corner of the building on the sunrise side, looking out over the sea.",
-    "occupancy": "2 adults + 2 children under 6",
+    "rate": null,
+    "images": [
+      "roomCorner",
+      "roomCornerView"
+    ],
+    "name": "Corner Deluxe Room",
+    "published": true,
     "guests": 4,
-    "updated_by": "imegha2357@gmail.com"
+    "occupancy": "2 adults + 2 children under 6",
+    "order": 3
   },
   {
     "id": "deluxe-seaview",
-    "images": [
-      "roomDeluxe",
-      "seaView"
+    "amenities": [
+      "sea_view",
+      "sunrise",
+      "bathroom",
+      "tv",
+      "phone",
+      "room_service",
+      "work_area"
     ],
-    "size": "",
-    "rate": null,
-    "view": "Sea view",
-    "beds": "King or twin",
+    "updated_at": "2026-10-30T10:43:45.759Z",
+    "updated_by": "imegha2357@gmail.com",
+    "category": "sea-view",
     "features": [
       "Faces the island memorials",
       "Sunrise from the bed",
@@ -51,85 +55,60 @@
       "Television",
       "Work area"
     ],
+    "view": "Sea view",
     "description": "Our classic sea-facing room. Look straight out to the Vivekananda Rock Memorial and the Thiruvalluvar Statue, and watch the sunrise without leaving your bed.",
-    "occupancy": "2 adults + 2 children under 6",
-    "updated_by": "imegha2357@gmail.com",
-    "summary": "Our classic sea-facing room. Look straight out to the Vivekananda Rock Memorial and the Thiruvalluvar Statue, and watch the sunrise without leaving your bed.",
-    "amenities": [
-      "sea_view",
-      "sunrise",
-      "bathroom",
-      "tv",
-      "phone",
-      "room_service",
-      "work_area"
-    ],
-    "published": true,
-    "order": 1,
-    "updated_at": "2026-10-30T10:43:45.759Z",
     "name": "Deluxe Seaview Room",
+    "order": 1,
+    "occupancy": "2 adults + 2 children under 6",
+    "rate": null,
+    "published": true,
     "guests": 4,
-    "category": "sea-view"
+    "summary": "Our classic sea-facing room. Look straight out to the Vivekananda Rock Memorial and the Thiruvalluvar Statue, and watch the sunrise without leaving your bed.",
+    "beds": "King or twin",
+    "size": "",
+    "images": [
+      "roomDeluxe",
+      "seaView"
+    ]
   },
   {
     "id": "executive-suite",
-    "summary": "The hotel’s suite category: sea views across to the two island memorials, the sunrise from the bed, and a work area for longer stays.",
-    "category": "sea-view",
-    "occupancy": "2 adults + 2 children under 6",
-    "amenities": [
-      "sea_view",
-      "sunrise",
-      "bathroom",
-      "tv",
-      "phone",
-      "room_service",
-      "work_area"
-    ],
-    "name": "Executive Suite",
     "updated_at": "2026-10-29T17:43:13.217Z",
-    "order": 5,
-    "images": [
-      "roomSuite",
-      "vivekananda"
-    ],
-    "published": true,
-    "guests": 4,
     "updated_by": "imegha2357@gmail.com",
-    "description": "The hotel’s suite category: sea views across to the two island memorials, the sunrise from the bed, and a work area for longer stays.",
+    "order": 5,
     "features": [
       "Suite",
       "Sea views to the island memorials",
       "Sunrise from the bed",
       "Work area"
     ],
-    "size": "",
-    "rate": null,
+    "occupancy": "2 adults + 2 children under 6",
+    "published": true,
+    "category": "sea-view",
     "view": "Sea view",
-    "beds": "King or twin"
+    "amenities": [
+      "sea_view",
+      "sunrise",
+      "bathroom",
+      "tv",
+      "phone",
+      "room_service",
+      "work_area"
+    ],
+    "rate": null,
+    "summary": "The hotel’s suite category: sea views across to the two island memorials, the sunrise from the bed, and a work area for longer stays.",
+    "description": "The hotel’s suite category: sea views across to the two island memorials, the sunrise from the bed, and a work area for longer stays.",
+    "name": "Executive Suite",
+    "size": "",
+    "beds": "King or twin",
+    "guests": 4,
+    "images": [
+      "roomSuite",
+      "vivekananda"
+    ]
   },
   {
     "id": "standard",
-    "name": "Standard Room",
-    "published": true,
-    "guests": 4,
-    "features": [
-      "Private bathroom",
-      "Television",
-      "Direct-dial phone",
-      "Work area"
-    ],
-    "updated_at": "2026-10-29T19:43:14.311Z",
-    "order": 2,
-    "occupancy": "2 adults + 2 children under 6",
-    "images": [
-      "roomStandard"
-    ],
-    "size": "300 sq ft",
-    "rate": null,
-    "category": "city-family",
-    "beds": "King or twin",
-    "view": "City view",
-    "description": "Wooden furnishings, a work area and views over the town as the evening lights come on.",
     "amenities": [
       "city_view",
       "bathroom",
@@ -138,23 +117,42 @@
       "room_service",
       "work_area"
     ],
+    "features": [
+      "Private bathroom",
+      "Television",
+      "Direct-dial phone",
+      "Work area"
+    ],
+    "summary": "Wooden furnishings, a work area and views over the town as the evening lights come on.",
+    "category": "city-family",
+    "view": "City view",
     "updated_by": "imegha2357@gmail.com",
-    "summary": "Wooden furnishings, a work area and views over the town as the evening lights come on."
+    "updated_at": "2026-10-29T19:43:14.311Z",
+    "description": "Wooden furnishings, a work area and views over the town as the evening lights come on.",
+    "images": [
+      "roomStandard"
+    ],
+    "size": "300 sq ft",
+    "beds": "King or twin",
+    "guests": 4,
+    "occupancy": "2 adults + 2 children under 6",
+    "published": true,
+    "rate": null,
+    "order": 2,
+    "name": "Standard Room"
   },
   {
     "id": "twin",
-    "name": "Twin Room (interconnected)",
-    "updated_by": "imegha2357@gmail.com",
+    "occupancy": "4 adults + 4 children under 6",
+    "view": "Sea and city view",
+    "published": true,
     "description": "Two interconnected rooms for families staying together. One balcony faces the sea and sunrise; the other overlooks the town.",
-    "features": [
-      "Two balconies",
-      "Interconnecting door",
-      "Sea and city views"
-    ],
     "images": [
       "roomTwin"
     ],
-    "published": true,
+    "updated_at": "2026-10-29T17:43:13.217Z",
+    "updated_by": "imegha2357@gmail.com",
+    "guests": 8,
     "amenities": [
       "sea_view",
       "city_view",
@@ -165,15 +163,17 @@
       "phone",
       "room_service"
     ],
-    "category": "city-family",
-    "summary": "Two interconnected rooms for families staying together. One balcony faces the sea and sunrise; the other overlooks the town.",
-    "guests": 8,
-    "beds": "King or twin",
-    "view": "Sea and city view",
-    "updated_at": "2026-10-29T17:43:13.217Z",
-    "rate": null,
     "size": "",
+    "beds": "King or twin",
+    "category": "city-family",
+    "name": "Twin Room (interconnected)",
+    "summary": "Two interconnected rooms for families staying together. One balcony faces the sea and sunrise; the other overlooks the town.",
     "order": 4,
-    "occupancy": "4 adults + 4 children under 6"
+    "rate": null,
+    "features": [
+      "Two balconies",
+      "Interconnecting door",
+      "Sea and city views"
+    ]
   }
 ]
