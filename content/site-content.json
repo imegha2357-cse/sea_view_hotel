@@ -1,72 +1,51 @@
 {
-  "banners": {},
   "categories": [
     {
-      "id": "sea-view",
+      "title": "Sea-view rooms",
       "text": "Rooms on the sea side of the hotel, facing the Vivekananda Rock Memorial and the Thiruvalluvar Statue. The sunrise comes to you.",
-      "title": "Sea-view rooms"
+      "id": "sea-view"
     },
     {
       "title": "City and family rooms",
-      "text": "Standard Rooms look over the town, and the interconnected Twin Rooms keep families together, with one balcony facing the sea.",
-      "id": "city-family"
+      "id": "city-family",
+      "text": "Standard Rooms look over the town, and the interconnected Twin Rooms keep families together, with one balcony facing the sea."
     }
   ],
-  "seeded": true,
-  "updated_by": "imegha2357@gmail.com",
   "updated_at": "2026-10-30T11:31:11.379Z",
-  "hero": [
-    {
-      "image": "vivekananda",
-      "caption": "Vivekananda Rock Memorial, a short ferry ride away"
-    },
-    {
-      "caption": "Hotel Sea View, East Car Street",
-      "image": "building"
-    },
-    {
-      "caption": "Deluxe Seaview Room",
-      "image": "roomDeluxe"
-    },
-    {
-      "caption": "Sea View Restaurant",
-      "image": "restaurant1"
-    },
-    {
-      "caption": "Hotel Sea View, East Car Street, at night",
-      "image": "frontNight"
-    }
-  ],
+  "updated_by": "imegha2357@gmail.com",
+  "highlights": {},
+  "banners": {},
+  "seeded": true,
   "gallery": [
     {
+      "image": "building",
       "cat": "Hotel",
-      "alt": "",
-      "image": "building"
+      "alt": ""
     },
     {
+      "image": "roomDeluxe",
       "cat": "Rooms",
-      "alt": "",
-      "image": "roomDeluxe"
+      "alt": ""
     },
     {
       "image": "vivekananda",
-      "cat": "Views",
-      "alt": ""
+      "alt": "",
+      "cat": "Views"
     },
     {
-      "image": "lobby",
+      "alt": "",
       "cat": "Hotel",
-      "alt": ""
+      "image": "lobby"
     },
     {
-      "cat": "Dining",
+      "image": "restaurant1",
       "alt": "",
-      "image": "restaurant1"
+      "cat": "Dining"
     },
     {
-      "alt": "",
+      "image": "roomSuite",
       "cat": "Rooms",
-      "image": "roomSuite"
+      "alt": ""
     },
     {
       "image": "thiruvalluvar",
@@ -74,14 +53,14 @@
       "alt": ""
     },
     {
-      "cat": "Hotel",
+      "image": "entrance",
       "alt": "",
-      "image": "entrance"
+      "cat": "Hotel"
     },
     {
       "image": "bar1",
-      "cat": "Dining",
-      "alt": ""
+      "alt": "",
+      "cat": "Dining"
     },
     {
       "image": "roomCorner",
@@ -89,9 +68,9 @@
       "cat": "Rooms"
     },
     {
-      "image": "sunset",
+      "cat": "Views",
       "alt": "",
-      "cat": "Views"
+      "image": "sunset"
     },
     {
       "alt": "",
@@ -99,9 +78,9 @@
       "image": "dining"
     },
     {
+      "image": "roomTwin",
       "alt": "",
-      "cat": "Rooms",
-      "image": "roomTwin"
+      "cat": "Rooms"
     },
     {
       "image": "meeting",
@@ -115,18 +94,18 @@
     },
     {
       "image": "restaurant2",
-      "alt": "",
-      "cat": "Dining"
-    },
-    {
-      "image": "roomStandard",
-      "cat": "Rooms",
+      "cat": "Dining",
       "alt": ""
     },
     {
-      "image": "bar2",
+      "image": "roomStandard",
       "alt": "",
-      "cat": "Dining"
+      "cat": "Rooms"
+    },
+    {
+      "alt": "",
+      "cat": "Dining",
+      "image": "bar2"
     },
     {
       "alt": "",
@@ -134,9 +113,9 @@
       "image": "gandhi"
     },
     {
-      "alt": "Lounge beside the lobby",
+      "image": "lounge",
       "cat": "Hotel",
-      "image": "lounge"
+      "alt": "Lounge beside the lobby"
     },
     {
       "image": "lobbyEntrance",
@@ -144,19 +123,19 @@
       "alt": "Lobby and entrance"
     },
     {
-      "alt": "Marble steps up to the lobby",
       "image": "foyer",
-      "cat": "Hotel"
+      "cat": "Hotel",
+      "alt": "Marble steps up to the lobby"
     },
     {
       "alt": "The view from a corner room",
-      "cat": "Rooms",
-      "image": "roomCornerView"
+      "image": "roomCornerView",
+      "cat": "Rooms"
     },
     {
-      "image": "buffetArea",
+      "cat": "Dining",
       "alt": "Buffet area",
-      "cat": "Dining"
+      "image": "buffetArea"
     },
     {
       "alt": "Buffet counter",
@@ -164,20 +143,41 @@
       "image": "buffet"
     },
     {
+      "alt": "Restaurant seating",
       "cat": "Dining",
-      "image": "restaurantHall",
-      "alt": "Restaurant seating"
+      "image": "restaurantHall"
     },
     {
-      "image": "conferenceTheatre",
+      "cat": "Hotel",
       "alt": "Conference hall in theatre seating",
-      "cat": "Hotel"
+      "image": "conferenceTheatre"
     },
     {
       "image": "meetingHall",
-      "alt": "Hall set for a function",
-      "cat": "Hotel"
+      "cat": "Hotel",
+      "alt": "Hall set for a function"
     }
   ],
-  "highlights": {}
+  "hero": [
+    {
+      "image": "vivekananda",
+      "caption": "Vivekananda Rock Memorial, a short ferry ride away"
+    },
+    {
+      "image": "building",
+      "caption": "Hotel Sea View, East Car Street"
+    },
+    {
+      "image": "roomDeluxe",
+      "caption": "Deluxe Seaview Room"
+    },
+    {
+      "image": "restaurant1",
+      "caption": "Sea View Restaurant"
+    },
+    {
+      "image": "frontNight",
+      "caption": "Hotel Sea View, East Car Street, at night"
+    }
+  ]
 }
