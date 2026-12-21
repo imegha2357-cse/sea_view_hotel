@@ -1,7 +1,148 @@
 {
-  "seeded": true,
   "updated_by": "imegha2357@gmail.com",
-  "banners": {},
+  "seeded": true,
+  "gallery": [
+    {
+      "alt": "",
+      "cat": "Hotel",
+      "image": "building"
+    },
+    {
+      "image": "roomDeluxe",
+      "alt": "",
+      "cat": "Rooms"
+    },
+    {
+      "alt": "",
+      "cat": "Views",
+      "image": "vivekananda"
+    },
+    {
+      "cat": "Hotel",
+      "alt": "",
+      "image": "lobby"
+    },
+    {
+      "alt": "",
+      "image": "restaurant1",
+      "cat": "Dining"
+    },
+    {
+      "image": "roomSuite",
+      "cat": "Rooms",
+      "alt": ""
+    },
+    {
+      "image": "thiruvalluvar",
+      "cat": "Views",
+      "alt": ""
+    },
+    {
+      "image": "entrance",
+      "cat": "Hotel",
+      "alt": ""
+    },
+    {
+      "image": "bar1",
+      "cat": "Dining",
+      "alt": ""
+    },
+    {
+      "cat": "Rooms",
+      "alt": "",
+      "image": "roomCorner"
+    },
+    {
+      "alt": "",
+      "cat": "Views",
+      "image": "sunset"
+    },
+    {
+      "alt": "",
+      "image": "dining",
+      "cat": "Dining"
+    },
+    {
+      "image": "roomTwin",
+      "alt": "",
+      "cat": "Rooms"
+    },
+    {
+      "cat": "Hotel",
+      "alt": "",
+      "image": "meeting"
+    },
+    {
+      "image": "beach",
+      "alt": "",
+      "cat": "Views"
+    },
+    {
+      "image": "restaurant2",
+      "alt": "",
+      "cat": "Dining"
+    },
+    {
+      "image": "roomStandard",
+      "alt": "",
+      "cat": "Rooms"
+    },
+    {
+      "image": "bar2",
+      "alt": "",
+      "cat": "Dining"
+    },
+    {
+      "alt": "",
+      "cat": "Views",
+      "image": "gandhi"
+    },
+    {
+      "cat": "Hotel",
+      "alt": "Lounge beside the lobby",
+      "image": "lounge"
+    },
+    {
+      "alt": "Lobby and entrance",
+      "cat": "Hotel",
+      "image": "lobbyEntrance"
+    },
+    {
+      "image": "foyer",
+      "cat": "Hotel",
+      "alt": "Marble steps up to the lobby"
+    },
+    {
+      "image": "roomCornerView",
+      "alt": "The view from a corner room",
+      "cat": "Rooms"
+    },
+    {
+      "cat": "Dining",
+      "alt": "Buffet area",
+      "image": "buffetArea"
+    },
+    {
+      "cat": "Dining",
+      "alt": "Buffet counter",
+      "image": "buffet"
+    },
+    {
+      "image": "restaurantHall",
+      "cat": "Dining",
+      "alt": "Restaurant seating"
+    },
+    {
+      "image": "conferenceTheatre",
+      "alt": "Conference hall in theatre seating",
+      "cat": "Hotel"
+    },
+    {
+      "alt": "Hall set for a function",
+      "cat": "Hotel",
+      "image": "meetingHall"
+    }
+  ],
   "hero": [
     {
       "caption": "Vivekananda Rock Memorial, a short ferry ride away",
@@ -25,159 +166,18 @@
     }
   ],
   "highlights": {},
-  "gallery": [
-    {
-      "image": "building",
-      "alt": "",
-      "cat": "Hotel"
-    },
-    {
-      "alt": "",
-      "cat": "Rooms",
-      "image": "roomDeluxe"
-    },
-    {
-      "image": "vivekananda",
-      "alt": "",
-      "cat": "Views"
-    },
-    {
-      "alt": "",
-      "cat": "Hotel",
-      "image": "lobby"
-    },
-    {
-      "image": "restaurant1",
-      "alt": "",
-      "cat": "Dining"
-    },
-    {
-      "image": "roomSuite",
-      "alt": "",
-      "cat": "Rooms"
-    },
-    {
-      "cat": "Views",
-      "alt": "",
-      "image": "thiruvalluvar"
-    },
-    {
-      "image": "entrance",
-      "alt": "",
-      "cat": "Hotel"
-    },
-    {
-      "image": "bar1",
-      "cat": "Dining",
-      "alt": ""
-    },
-    {
-      "alt": "",
-      "cat": "Rooms",
-      "image": "roomCorner"
-    },
-    {
-      "image": "sunset",
-      "cat": "Views",
-      "alt": ""
-    },
-    {
-      "image": "dining",
-      "cat": "Dining",
-      "alt": ""
-    },
-    {
-      "image": "roomTwin",
-      "cat": "Rooms",
-      "alt": ""
-    },
-    {
-      "image": "meeting",
-      "cat": "Hotel",
-      "alt": ""
-    },
-    {
-      "image": "beach",
-      "cat": "Views",
-      "alt": ""
-    },
-    {
-      "image": "restaurant2",
-      "alt": "",
-      "cat": "Dining"
-    },
-    {
-      "alt": "",
-      "cat": "Rooms",
-      "image": "roomStandard"
-    },
-    {
-      "alt": "",
-      "cat": "Dining",
-      "image": "bar2"
-    },
-    {
-      "alt": "",
-      "cat": "Views",
-      "image": "gandhi"
-    },
-    {
-      "alt": "Lounge beside the lobby",
-      "cat": "Hotel",
-      "image": "lounge"
-    },
-    {
-      "cat": "Hotel",
-      "alt": "Lobby and entrance",
-      "image": "lobbyEntrance"
-    },
-    {
-      "image": "foyer",
-      "cat": "Hotel",
-      "alt": "Marble steps up to the lobby"
-    },
-    {
-      "alt": "The view from a corner room",
-      "cat": "Rooms",
-      "image": "roomCornerView"
-    },
-    {
-      "cat": "Dining",
-      "alt": "Buffet area",
-      "image": "buffetArea"
-    },
-    {
-      "alt": "Buffet counter",
-      "cat": "Dining",
-      "image": "buffet"
-    },
-    {
-      "alt": "Restaurant seating",
-      "cat": "Dining",
-      "image": "restaurantHall"
-    },
-    {
-      "cat": "Hotel",
-      "alt": "Conference hall in theatre seating",
-      "image": "conferenceTheatre"
-    },
-    {
-      "image": "meetingHall",
-      "alt": "Hall set for a function",
-      "cat": "Hotel"
-    }
-  ],
+  "banners": {},
+  "updated_at": "2026-10-30T11:31:11.379Z",
   "categories": [
     {
-      "text": "Rooms on the sea side of the hotel, facing the Vivekananda Rock Memorial and the Thiruvalluvar Statue. The sunrise comes to you.",
+      "id": "sea-view",
       "title": "Sea-view rooms",
-      "id": "sea-view"
+      "text": "Rooms on the sea side of the hotel, facing the Vivekananda Rock Memorial and the Thiruvalluvar Statue. The sunrise comes to you."
     },
     {
       "text": "Standard Rooms look over the town, and the interconnected Twin Rooms keep families together, with one balcony facing the sea.",
-      "title": "City and family rooms",
-      "id": "city-family"
+      "id": "city-family",
+      "title": "City and family rooms"
     }
-  ],
-  "updated_at": "2026-10-30T11:31:11.379Z"
+  ]
 }
