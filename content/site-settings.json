@@ -1,11 +1,11 @@
 {
   "theme": "diwali",
-  "check_in": "",
-  "check_out": "",
-  "review_link": "",
+  "stay_info": {},
   "updated_at": "2026-10-30T14:09:19.168Z",
   "updated_by": "imegha2357@gmail.com",
-  "social": {},
-  "stay_info": {},
-  "loyalty_rules": ""
+  "review_link": "",
+  "check_out": "",
+  "check_in": "",
+  "loyalty_rules": "",
+  "social": {}
 }
