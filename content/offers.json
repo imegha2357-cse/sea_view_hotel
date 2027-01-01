@@ -3,76 +3,76 @@
     "id": "EXPLORE",
     "updated_by": "imegha2357@gmail.com",
     "image": "vivekananda",
-    "type": "stay",
-    "title": "Stay and sightseeing",
     "published": true,
-    "text": "Your room plus a sightseeing plan from our travel desk: the island memorials, the Gandhi Memorial Mandapam, the beach and Sunset Point.",
     "tag": "With our travel desk",
-    "room": "",
+    "updated_at": "2026-10-29T17:43:13.217Z",
     "code": "EXPLORE",
+    "room": "",
+    "text": "Your room plus a sightseeing plan from our travel desk: the island memorials, the Gandhi Memorial Mandapam, the beach and Sunset Point.",
     "order": 3,
     "includes": [
       "Any room type",
       "Sightseeing tour arranged by our travel desk",
       "Pick-up from the station or bus stand on request"
     ],
-    "updated_at": "2026-10-29T17:43:13.217Z"
+    "title": "Stay and sightseeing",
+    "type": "stay"
   },
   {
     "id": "FAMILY",
+    "tag": "Families",
+    "order": 2,
     "includes": [
       "Interconnected Twin Rooms",
       "Sleeps 4 adults and 4 children under 6",
       "24-hour room service"
     ],
-    "image": "roomTwin",
-    "type": "stay",
-    "updated_by": "imegha2357@gmail.com",
+    "code": "FAMILY",
     "title": "Family together",
+    "image": "roomTwin",
     "text": "Two interconnected rooms with a door between them: everyone close, everyone with their own space. One balcony faces the sea.",
-    "tag": "Families",
-    "published": true,
     "updated_at": "2026-10-29T17:43:13.217Z",
     "room": "Twin Room (interconnected)",
-    "code": "FAMILY",
-    "order": 2
+    "published": true,
+    "updated_by": "imegha2357@gmail.com",
+    "type": "stay"
   },
   {
     "id": "LONGSTAY",
+    "image": "roomSuite",
+    "code": "LONGSTAY",
+    "updated_at": "2026-10-29T17:43:13.217Z",
+    "updated_by": "imegha2357@gmail.com",
+    "order": 4,
     "includes": [
       "Any room type",
       "Rate quoted for your dates",
       "Restaurant and 24-hour room service on site"
     ],
-    "updated_by": "imegha2357@gmail.com",
-    "image": "roomSuite",
-    "type": "stay",
-    "title": "Longer stays",
-    "text": "Staying four nights or more? Tell us your dates and ask our team for a rate for a longer stay.",
     "tag": "4 nights or more",
-    "updated_at": "2026-10-29T17:43:13.217Z",
+    "type": "stay",
     "published": true,
     "room": "",
-    "code": "LONGSTAY",
-    "order": 4
+    "text": "Staying four nights or more? Tell us your dates and ask our team for a rate for a longer stay.",
+    "title": "Longer stays"
   },
   {
     "id": "MEET",
-    "order": 5,
-    "room": "",
-    "code": "MEET",
     "updated_by": "imegha2357@gmail.com",
+    "type": "meeting",
+    "room": "",
+    "image": "meeting",
+    "text": "Hold your meeting or training in our conference hall, with catering from Sea View Restaurant and rooms for people travelling in.",
+    "published": true,
+    "updated_at": "2026-10-29T17:43:13.217Z",
+    "title": "Meeting and stay",
+    "code": "MEET",
+    "order": 5,
+    "tag": "Business",
     "includes": [
       "Conference hall",
       "Catering from Sea View Restaurant",
       "Rooms for attendees"
-    ],
-    "tag": "Business",
-    "text": "Hold your meeting or training in our conference hall, with catering from Sea View Restaurant and rooms for people travelling in.",
-    "title": "Meeting and stay",
-    "updated_at": "2026-10-29T17:43:13.217Z",
-    "type": "meeting",
-    "image": "meeting",
-    "published": true
+    ]
   }
 ]
