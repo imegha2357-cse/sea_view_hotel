@@ -1,129 +1,129 @@
 [
   {
     "id": "menu",
-    "updated_by": "imegha2357@gmail.com",
     "items": [
       {
+        "hidden": true,
+        "note": "Demo dish: replace with the real menu",
         "section": "Breakfast",
-        "note": "Demo dish: replace with the real menu",
-        "hidden": true,
-        "price": "",
         "diet": "Veg",
-        "name": "Idli with sambar and chutney"
-      },
-      {
-        "price": "",
-        "name": "Masala dosa",
-        "diet": "Veg",
-        "hidden": true,
-        "section": "Breakfast",
-        "note": "Demo dish: replace with the real menu"
-      },
-      {
-        "section": "Breakfast",
-        "note": "Demo dish: replace with the real menu",
-        "hidden": true,
-        "price": "",
-        "diet": "Veg",
-        "name": "Pongal with vada"
-      },
-      {
-        "section": "Starters",
-        "diet": "Veg",
-        "name": "Gobi 65",
-        "price": "",
-        "hidden": true,
-        "note": "Demo dish: replace with the real menu"
-      },
-      {
-        "diet": "Non-veg",
-        "price": "",
-        "name": "Chicken 65",
-        "note": "Demo dish: replace with the real menu",
-        "section": "Starters",
-        "hidden": true
-      },
-      {
-        "name": "Fish fry",
-        "diet": "Non-veg",
-        "price": "",
-        "hidden": true,
-        "note": "Demo dish: replace with the real menu",
-        "section": "Starters"
-      },
-      {
-        "section": "Mains",
-        "price": "",
-        "name": "South Indian meals",
-        "diet": "Veg",
-        "hidden": true,
-        "note": "Demo dish: replace with the real menu"
-      },
-      {
-        "diet": "Non-veg",
-        "name": "Kerala fish curry",
-        "section": "Mains",
-        "price": "",
-        "hidden": true,
-        "note": "Demo dish: replace with the real menu"
-      },
-      {
-        "note": "Demo dish: replace with the real menu",
-        "price": "",
-        "diet": "Non-veg",
-        "section": "Mains",
-        "hidden": true,
-        "name": "Chettinad chicken"
-      },
-      {
-        "diet": "Veg",
-        "section": "Mains",
-        "name": "Paneer butter masala",
-        "note": "Demo dish: replace with the real menu",
-        "hidden": true,
+        "name": "Idli with sambar and chutney",
         "price": ""
       },
       {
+        "section": "Breakfast",
         "note": "Demo dish: replace with the real menu",
         "hidden": true,
+        "price": "",
+        "name": "Masala dosa",
+        "diet": "Veg"
+      },
+      {
+        "note": "Demo dish: replace with the real menu",
+        "hidden": true,
+        "section": "Breakfast",
+        "diet": "Veg",
+        "name": "Pongal with vada",
+        "price": ""
+      },
+      {
+        "hidden": true,
+        "price": "",
+        "note": "Demo dish: replace with the real menu",
+        "name": "Gobi 65",
+        "section": "Starters",
+        "diet": "Veg"
+      },
+      {
+        "price": "",
+        "name": "Chicken 65",
+        "diet": "Non-veg",
+        "section": "Starters",
+        "note": "Demo dish: replace with the real menu",
+        "hidden": true
+      },
+      {
+        "diet": "Non-veg",
+        "price": "",
+        "section": "Starters",
+        "name": "Fish fry",
+        "note": "Demo dish: replace with the real menu",
+        "hidden": true
+      },
+      {
+        "hidden": true,
+        "note": "Demo dish: replace with the real menu",
+        "section": "Mains",
+        "diet": "Veg",
+        "price": "",
+        "name": "South Indian meals"
+      },
+      {
+        "name": "Kerala fish curry",
+        "section": "Mains",
+        "diet": "Non-veg",
+        "price": "",
+        "hidden": true,
+        "note": "Demo dish: replace with the real menu"
+      },
+      {
+        "section": "Mains",
+        "note": "Demo dish: replace with the real menu",
+        "hidden": true,
+        "price": "",
+        "diet": "Non-veg",
+        "name": "Chettinad chicken"
+      },
+      {
+        "note": "Demo dish: replace with the real menu",
+        "hidden": true,
+        "price": "",
+        "section": "Mains",
+        "name": "Paneer butter masala",
+        "diet": "Veg"
+      },
+      {
+        "hidden": true,
+        "note": "Demo dish: replace with the real menu",
         "diet": "Veg",
         "section": "Breads and rice",
         "name": "Veg fried rice",
         "price": ""
       },
       {
-        "section": "Breads and rice",
-        "diet": "Veg",
         "hidden": true,
+        "diet": "Veg",
+        "section": "Breads and rice",
         "name": "Parotta",
-        "price": "",
-        "note": "Demo dish: replace with the real menu"
+        "note": "Demo dish: replace with the real menu",
+        "price": ""
       },
       {
-        "price": "",
-        "name": "Egg biryani",
+        "note": "Demo dish: replace with the real menu",
         "section": "Breads and rice",
         "diet": "Egg",
-        "note": "Demo dish: replace with the real menu",
-        "hidden": true
+        "hidden": true,
+        "price": "",
+        "name": "Egg biryani"
       },
       {
-        "price": "",
-        "name": "Gulab jamun",
+        "note": "Demo dish: replace with the real menu",
         "section": "Desserts",
-        "diet": "Veg",
-        "note": "Demo dish: replace with the real menu",
-        "hidden": true
+        "hidden": true,
+        "name": "Gulab jamun",
+        "price": "",
+        "diet": "Veg"
       },
       {
-        "diet": "Vegan",
-        "price": "",
         "section": "Drinks",
+        "price": "",
         "name": "Fresh lime soda",
-        "note": "Demo dish: replace with the real menu",
-        "hidden": true
+        "hidden": true,
+        "diet": "Vegan",
+        "note": "Demo dish: replace with the real menu"
       }
     ],
-    "updated_at": "2026-10-30T13:23:32.540Z"
+    "updated_at": "2026-10-30T13:23:32.540Z",
+    "updated_by": "imegha2357@gmail.com"
   }
 ]
